@@ -10,6 +10,8 @@
 ![Offline](https://img.shields.io/badge/100%25-offline-2E7D32)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-AGPL--3.0-blue)
 
+<a href="https://github.com/Dex057/conversor-processos/releases/latest/download/Instalar-Conversor-de-Processos.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20para%20Windows-148%20MB-2E7D32?style=for-the-badge" alt="Baixar para Windows" height="44"></a>
+
 <img src="imagens/janela.png" alt="Janela do programa com um processo fictício convertido e o prompt sugerido" width="820">
 
 </div>
@@ -63,6 +65,14 @@ E a lista de conferência traz links que abrem o PDF na página certa:
 
 <sub>O processo das imagens é fictício.</sub>
 
+## Instalar
+
+1. [Baixe o instalador](https://github.com/Dex057/conversor-processos/releases/latest/download/Instalar-Conversor-de-Processos.exe) e abra.
+2. Se aparecer "O Windows protegeu o computador", clique em **Mais informações › Executar assim mesmo**. O aviso aparece porque o instalador não tem assinatura digital paga.
+3. Avance até o fim e use o atalho **Conversor de Processos**.
+
+Vem com tudo embutido: não precisa de Python, de Tesseract nem de senha de administrador. Ocupa cerca de 500 MB e, depois de instalado, funciona sem internet.
+
 ## Como usar
 
 1. Escolha o PDF e o máximo de arquivos.
@@ -98,8 +108,6 @@ Sem janela: `python motor.py "C:\caminho\autos.pdf" 10`
 Teste: `python teste.py`
 
 ## Gerar o instalador
-
-O instalador leva tudo embutido: quem recebe não precisa de Python, de Tesseract nem de senha de administrador.
 
 ```powershell
 python -m venv _build/venv
