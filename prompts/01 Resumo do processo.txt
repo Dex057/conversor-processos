@@ -1,0 +1,9 @@
+Título: Resumo do processo
+Indicado para: 
+---
+Faça um resumo do processo para um advogado que nunca viu os autos:
+1. Partes e o que cada uma quer.
+2. Fatos principais, em ordem de data.
+3. O que já foi decidido, por quem e quando.
+4. Situação atual e o que está pendente.
+Use frases curtas e cite Id e página em cada afirmação.

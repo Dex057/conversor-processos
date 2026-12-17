@@ -1,0 +1,6 @@
+Título: Conferir as citações da resposta anterior
+Indicado para: 
+---
+Revise a sua resposta anterior. Para cada Id e página citados, volte ao arquivo e confirme se o trecho existe ali e diz aquilo mesmo.
+Monte uma tabela: Afirmação | Id e página | Trecho literal | Confirmado (sim, não ou em parte).
+Corrija ou retire o que não se confirmar.

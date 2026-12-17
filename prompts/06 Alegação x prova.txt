@@ -1,0 +1,5 @@
+Título: Alegação x prova
+Indicado para: procedimento comum, execução, mandado de segurança, embargos
+---
+Monte uma tabela com cada alegação de fato relevante: Alegação | Quem alega | Documento que sustenta (Id e página) | Documento que contraria (Id e página) | Situação (provada, contestada ou sem prova).
+Depois, liste as alegações sem prova nos arquivos e diga se o documento pode estar entre os ausentes.

@@ -1,0 +1,9 @@
+Título: Recurso - argumentos de cada lado
+Indicado para: agravo, apelação, recurso, embargos
+---
+Analise o recurso:
+1. O que a decisão recorrida decidiu e com quais fundamentos.
+2. Tabela com cada argumento de quem recorre, a resposta da parte contrária e a prova indicada por cada lado.
+3. Argumentos que ficaram sem resposta.
+4. Pontos fortes e fracos de cada lado.
+Diferencie o que está nos autos do que é avaliação sua.

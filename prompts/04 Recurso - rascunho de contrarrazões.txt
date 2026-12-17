@@ -1,0 +1,9 @@
+Título: Recurso - rascunho de contrarrazões
+Indicado para: agravo, apelação, recurso
+---
+Prepare um rascunho de contrarrazões em favor da parte recorrida:
+1. Síntese do recurso.
+2. Preliminares cabíveis, só se houver base nos autos.
+3. Resposta a cada argumento, na ordem em que aparece no recurso.
+4. Pedidos.
+Não invente jurisprudência: onde couber um precedente, escreva [PESQUISAR PRECEDENTE SOBRE ...]. Termine com a lista dos pontos que o advogado precisa conferir.

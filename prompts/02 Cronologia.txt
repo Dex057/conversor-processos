@@ -1,0 +1,5 @@
+Título: Cronologia
+Indicado para: 
+---
+Monte uma tabela cronológica dos fatos e dos atos do processo, com as colunas: Data | O que aconteceu | Quem praticou | Id | Página.
+Separe a data do ato da data em que o documento foi juntado. Se uma data estiver ilegível ou em dúvida, escreva "conferir" em vez de supor.

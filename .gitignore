@@ -1,0 +1,12 @@
+_build/
+dist/
+__pycache__/
+*.lnk
+
+# nunca versionar autos nem o resultado das conversões
+*.pdf
+*- convertido/
+andamento.jsonl
+resultado.json
+conferencia.html
+conferencia.csv

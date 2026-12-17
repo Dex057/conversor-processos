@@ -1,0 +1,5 @@
+Título: Contratos - partes, valores e cláusulas
+Indicado para: execução, cobrança, monitória, despejo, procedimento comum
+---
+Localize todos os contratos, aditivos e escrituras e monte uma tabela: Documento | Partes | Data | Objeto | Valor | Prazo | Multa e juros | Id | Página.
+Depois, aponte divergências entre eles (valores, datas, nomes) e as cláusulas relevantes para a disputa. Marque com "conferir" todo número que tenha aviso de conferência na página.
